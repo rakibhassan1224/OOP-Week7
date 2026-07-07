@@ -44,3 +44,26 @@ class Refrigerator extends Appliance {
         System.out.println("Store food & beverages...");
     }
 }
+class AirConditioner extends Appliance {
+
+    public AirConditioner(String brand) {
+        super(brand);
+    }
+
+    @Override
+    public void operate() {
+        System.out.println("Cooling the room...");
+    }
+}
+
+class Microwave extends Appliance {
+
+    public Microwave(String brand) {
+        super(brand);
+    }
+
+    @Override
+    public void operate() {
+        System.out.println("Heating food...");
+    }
+}

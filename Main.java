@@ -4,6 +4,8 @@ public class Main {
 
         Appliance washingMachine = new WashingMachine("LG");
         Appliance refrigerator = new Refrigerator("Panasonic");
+        Appliance airConditioner = new AirConditioner("Daikin");
+        Appliance microwave = new Microwave("Samsung");
 
         washingMachine.displayBrand();
         washingMachine.turnOn();
@@ -16,5 +18,19 @@ public class Main {
         refrigerator.turnOn();
         refrigerator.operate();
         refrigerator.turnOff();
+
+        System.out.println();
+
+        airConditioner.displayBrand();
+        airConditioner.turnOn();
+        airConditioner.operate();
+        airConditioner.turnOff();
+
+        System.out.println();
+
+        microwave.displayBrand();
+        microwave.turnOn();
+        microwave.operate();
+        microwave.turnOff();
     }
 }
